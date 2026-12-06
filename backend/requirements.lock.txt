@@ -15,7 +15,7 @@ cycler==0.12.1
 defusedxml==0.7.1
 et_xmlfile==2.0.0
 fastapi==0.142.2
-filelock==4.2.1
+filelock==4.3.0
 flatbuffers==25.12.19
 fonttools==4.67.0
 fsspec==2026.9.0
@@ -38,7 +38,7 @@ omegaconf==2.4.0
 onnxruntime==1.30.0
 opencv-python==5.0.0.93
 openpyxl==3.1.5
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
 packaging==26.3
 pdfminer.six==20260107
 pdfplumber==0.11.10
