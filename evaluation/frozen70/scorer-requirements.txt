@@ -21,7 +21,7 @@ pyee==13.0.1
 pypdf==6.21.4
 RapidFuzz==3.14.6
 requests==2.34.2
-soupsieve==2.10
+soupsieve==4.0
 tqdm==4.70.1
 typing_extensions==4.16.0
 urllib3==2.8.0
