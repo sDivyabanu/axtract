@@ -18,7 +18,7 @@ pillow==13.0.0
 playwright==1.63.0
 psutil==7.2.2
 pyee==13.0.1
-pypdf==6.21.4
+pypdf==7.2.0
 RapidFuzz==3.14.6
 requests==2.34.2
 soupsieve==4.0
